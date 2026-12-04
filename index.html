@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d20">
+  <title>For Alyaa ✦</title>
+  <style>
+    :root {
+      --night: #080c1c;
+      --navy: #101a38;
+      --lavender: #c9c2ff;
+      --pink: #f4c9e4;
+      --gold: #f6dfaa;
+      --white: #f8f6ff;
+      --muted: #c3c4d8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--white);
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at 15% 12%, rgba(116,126,205,.22), transparent 27rem),
+        radial-gradient(circle at 85% 40%, rgba(174,117,174,.15), transparent 25rem),
+        linear-gradient(160deg, #080c1c 0%, #10152c 55%, #090d20 100%);
+      overflow-x: hidden;
+    }
+    #stars { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+    .star {
+      position: absolute; width: 2px; height: 2px; border-radius: 50%;
+      background: #fff; opacity: .7; box-shadow: 0 0 8px #fff;
+      animation: twinkle 3.5s infinite ease-in-out;
+    }
+    @keyframes twinkle { 0%,100% { opacity: .2; transform: scale(.8); } 50% { opacity: .95; transform: scale(1.35); } }
+    .wrap { position: relative; z-index: 1; width: min(900px, 92%); margin: auto; }
+    header { min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 5rem 1rem 4rem; }
+    .eyebrow {
+      color: var(--gold); text-transform: uppercase; letter-spacing: .28em;
+      font: 600 .72rem/1.6 Arial, sans-serif; margin-bottom: 1.4rem;
+    }
+    h1 { font-size: clamp(3.1rem, 10vw, 6.5rem); line-height: .98; font-weight: 400; margin: 0; letter-spacing: -.045em; }
+    h1 span { color: var(--pink); font-style: italic; }
+    .subtitle { color: var(--muted); font: 1rem/1.8 Arial, sans-serif; max-width: 34rem; margin: 1.5rem auto 0; }
+    .date-pill {
+      display: inline-block; margin-top: 2rem; padding: .7rem 1.2rem;
+      border: 1px solid rgba(246,223,170,.45); border-radius: 99px;
+      color: var(--gold); font: .78rem Arial, sans-serif; letter-spacing: .13em;
+    }
+    .scroll-note { margin-top: 4.5rem; color: #aeb3d0; font: .7rem Arial, sans-serif; letter-spacing: .2em; text-transform: uppercase; }
+    .scroll-note:after { content: "↓"; display: block; font-size: 1.2rem; margin-top: .7rem; color: var(--pink); }
+    section { padding: 4.5rem 0; }
+    .section-kicker { color: var(--gold); font: .7rem Arial, sans-serif; text-transform: uppercase; letter-spacing: .25em; text-align: center; }
+    h2 { text-align: center; font-weight: 400; font-size: clamp(2rem, 6vw, 3.3rem); margin: .8rem 0 2rem; }
+    .letter {
+      max-width: 700px; margin: auto; padding: clamp(1.5rem, 5vw, 3rem);
+      border: 1px solid rgba(201,194,255,.23); border-radius: 22px;
+      background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+      box-shadow: 0 25px 80px rgba(0,0,0,.22);
+      color: #e6e3f4; font-size: 1.08rem; line-height: 1.95;
+    }
+    .letter p { margin: 0 0 1.1rem; }
+    .letter p:last-child { margin-bottom: 0; }
+    .signature { color: var(--pink); font-style: italic; margin-top: 1.5rem !important; }
+    .quote-card {
+      max-width: 650px; margin: auto; padding: 2.2rem 1.5rem; text-align: center;
+      border-top: 1px solid rgba(246,223,170,.35); border-bottom: 1px solid rgba(246,223,170,.35);
+    }
+    #quote { font-size: clamp(1.35rem, 4vw, 2rem); line-height: 1.55; color: #f5eafa; min-height: 5rem; }
+    .quote-by { color: var(--gold); font: .72rem Arial, sans-serif; letter-spacing: .15em; text-transform: uppercase; margin-top: 1rem; }
+    button {
+      border: 1px solid rgba(201,194,255,.55); border-radius: 99px; padding: .9rem 1.35rem;
+      background: rgba(201,194,255,.1); color: var(--white); cursor: pointer;
+      font: .78rem Arial, sans-serif; letter-spacing: .08em; transition: .2s ease;
+    }
+    button:hover { background: rgba(201,194,255,.22); transform: translateY(-2px); }
+    .quote-card button { margin-top: 1.7rem; }
+    .cake-area { text-align: center; }
+    .cake { font-size: 5rem; filter: drop-shadow(0 0 22px rgba(246,223,170,.2)); margin: 1rem 0; }
+    .cake-copy { color: var(--muted); font: .92rem/1.8 Arial, sans-serif; max-width: 34rem; margin: 0 auto 1.5rem; }
+    #candle-message { min-height: 1.8rem; color: var(--pink); font-style: italic; margin-top: 1rem; }
+    .certificate {
+      max-width: 700px; margin: auto; padding: clamp(1.5rem, 5vw, 3rem);
+      text-align: center; border: 1px solid rgba(246,223,170,.55);
+      outline: 1px solid rgba(246,223,170,.2); outline-offset: 7px;
+      background: rgba(255,255,255,.035);
+    }
+    .certificate .seal { color: var(--gold); font-size: 2rem; }
+    .certificate h3 { color: var(--gold); font-size: clamp(1.8rem, 5vw, 2.7rem); font-weight: 400; margin: 1rem 0; }
+    .certificate p { color: var(--muted); font: .9rem/1.8 Arial, sans-serif; }
+    .recipient { font-size: clamp(1.6rem, 5vw, 2.5rem); color: var(--pink); font-style: italic; margin: 1.2rem 0; }
+    footer { text-align: center; padding: 3rem 1rem 4rem; color: #9fa4c0; font: .75rem/1.8 Arial, sans-serif; letter-spacing: .06em; }
+    .heart { color: var(--pink); }
+    @media (max-width: 560px) {
+      header { min-height: 92svh; }
+      section { padding: 3.4rem 0; }
+      .letter { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div id="stars" aria-hidden="true"></div>
+  <main class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">A little page, made just for you</div>
+        <h1>Happy Birthday,<br><span>Alyaa.</span></h1>
+        <p class="subtitle">A whole page of appreciation, good wishes, and a little midnight magic — because you deserve to feel celebrated.</p>
+        <div class="date-pill">MONDAY · 07 DECEMBER 2026</div>
+        <div class="scroll-note">There's more below</div>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-kicker">A note for you</div>
+      <h2>Dear Alyaa,</h2>
+      <article class="letter">
+        <p>Happy birthday, Alyaa! I hope today brings you the kind of happiness that stays, even after the candles are blown out.</p>
+        <p>Being our class leader is not always easy. There are days when things get hectic, people get difficult, and everything seems to land on your shoulders. But you still show up, keep things moving, and try your best to be fair to everyone. That says a lot about you.</p>
+        <p>You're smart, full of energy, hardworking, and stronger than you probably give yourself credit for. And hey, you don't have to have everything figured out all the time. You're allowed to rest, make mistakes, laugh loudly, and enjoy being young, too.</p>
+        <p>I hope this new chapter brings you more reasons to smile, people who appreciate you, exciting little adventures, and the courage to go after everything you dream about. Keep being your bright, one-of-a-kind self.</p>
+        <p>Have the loveliest birthday. You deserve good things — today and always.</p>
+        <p class="signature">—manda-</p>
+      </article>
+    </section>
+
+    <section>
+      <div class="section-kicker">A reminder for the days ahead</div>
+      <h2>Keep this close.</h2>
+      <div class="quote-card">
+        <div id="quote">“You don't have to shine every second to be someone who brings light.”</div>
+        <div class="quote-by">A little reminder for you</div>
+        <button id="quote-button" type="button">Another little reminder ✦</button>
+      </div>
+    </section>
+
+    <section class="cake-area">
+      <div class="section-kicker">Make a wish</div>
+      <h2>One more birthday moment.</h2>
+      <div class="cake" aria-hidden="true">🎂</div>
+      <p class="cake-copy">Take a breath, think of something wonderful, and tap the button when you're ready to blow out the candles. Your wish is yours to keep.</p>
+      <button id="candle-button" type="button">Blow out the candles ✨</button>
+      <div id="candle-message" aria-live="polite"></div>
+    </section>
+
+    <section>
+      <div class="section-kicker">An official little announcement</div>
+      <h2>And the award goes to...</h2>
+      <div class="certificate">
+        <div class="seal">✦</div>
+        <div class="section-kicker">This certificate is proudly presented to</div>
+        <div class="recipient">Alyaa Mustafina</div>
+        <h3>The Best Class Leader</h3>
+        <p>For showing up, putting in the effort, looking out for the class, and doing your best even when the days get busy.</p>
+        <p style="margin-top:1.8rem;color:#f6dfaa;letter-spacing:.12em;">AWARDED WITH APPRECIATION · 07 DECEMBER 2026</p>
+        <p style="font-style:italic;color:#f4c9e4;">You did great. Don't forget that.</p>
+      </div>
+    </section>
+
+    <footer>
+      Made with appreciation, a little stardust, and lots of good wishes.<br>
+      <span class="heart">♥</span> For Alyaa, on 07 December 2026.
+    </footer>
+  </main>
+  <script>
+    // A small star field, generated locally in the browser.
+    const starLayer = document.getElementById('stars');
+    for (let i = 0; i < 95; i++) {
+      const star = document.createElement('i');
+      star.className = 'star';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.animationDelay = (Math.random() * 4) + 's';
+      star.style.animationDuration = (2.5 + Math.random() * 3) + 's';
+      if (Math.random() > .8) { star.style.width = '3px'; star.style.height = '3px'; }
+      starLayer.appendChild(star);
+    }
+
+    const quotes = [
+      '“You don’t have to shine every second to be someone who brings light.”',
+      '“You are allowed to grow at your own pace. There is no deadline for becoming yourself.”',
+      '“The little things you do matter more than you know.”',
+      '“You can be proud of how far you’ve come and still be excited for what’s next.”',
+      '“Even on your busiest days, remember that you deserve kindness too.”'
+    ];
+    let quoteIndex = 0;
+    document.getElementById('quote-button').addEventListener('click', () => {
+      quoteIndex = (quoteIndex + 1) % quotes.length;
+      document.getElementById('quote').textContent = quotes[quoteIndex];
+    });
+
+    document.getElementById('candle-button').addEventListener('click', (event) => {
+      document.querySelector('.cake').textContent = '🎂';
+      document.getElementById('candle-message').textContent = 'Wish sent to the universe. May something beautiful find its way to you. ✨';
+      event.currentTarget.textContent = 'Wish made! ♥';
+      event.currentTarget.disabled = true;
+      event.currentTarget.style.opacity = '.7';
+    });
+  </script>
+</body>
+</html>
